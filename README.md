@@ -1,6 +1,6 @@
 # Tasyakuran
 
-# Undangan Digital Tasyakuran Aqiqah — Aisyifa Nur Qanita
+
 # Undangan Digital Tasyakuran Aqiqah — Asyifa Nur Qanita
 
 Website undangan digital **Tasyakuran Aqiqah** yang elegan, interaktif, responsif untuk smartphone hingga desktop, dan mempertahankan identitas visual desain undangan asli (nuansa ungu-magenta damask klasik, bingkai foto bayi emas, kilau lembut, serta awan putih dan pink di bagian bawah).
